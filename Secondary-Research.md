@@ -1,4 +1,4 @@
-<h2>Subtopics</h2>
+<h1>Subtopics</h1>
 
 * media psychology
 * digital activism
