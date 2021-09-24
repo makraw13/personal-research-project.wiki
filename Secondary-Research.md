@@ -1,13 +1,14 @@
-<h1>Subtopic Fields</h1>
-* media pyschology
-* online, digital activism
-* political participation
-media & Politics
-trust in information
-media/information ethics
-movement for reproductive justice
-policies + reproductive rights
-technology + feminism
-technology + social change
+<h2>Subtopics</h2>
 
-<h1>Initial Takeaways</h1>
+* media psychology
+* digital activism
+* political participation
+* media & politics
+* trust in information
+* media/information ethics
+* movement for reproductive justice
+* policies + reproductive rights
+* technology + feminism
+* technology + social change
+
+<h1>Initial Research Takeaways</h1>
