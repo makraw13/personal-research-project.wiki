@@ -1,0 +1,1 @@
+<h1>Low Fidelity Research Takeaways</h1>
