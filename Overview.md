@@ -1,6 +1,6 @@
 <h2>Hello! My name is Michaela Krawczyk</h2>
 
-Welcome to my personal research project, mediated through the Cox Research Scholar's program, mentored by Katie Siek (Luddy School of Informatics, Computing, & Engineering) and Cassidy Sugimoto (Georgia Tech), and supported by numerous students and faculty members of Indiana University Bloomington.
+Welcome to my personal research project, mediated through the Cox Research Scholar's program, mentored by Katie Siek (IU Luddy School of Informatics, Computing, & Engineering) and Cassidy Sugimoto (Georgia Tech School of Public Policy), and supported by numerous students and faculty members of Indiana University Bloomington.
 <br>
 
 <h3>How I got here...</h3>
