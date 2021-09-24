@@ -1,8 +1,5 @@
 <h1>Subtopic Fields</h1>
 * media pyschology
-
-
-* media Psychology
 * online, digital activism
 * political participation
 media & Politics
