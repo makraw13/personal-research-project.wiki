@@ -1,7 +1,7 @@
 <h1>Subtopic Fields</h1>
-* media Psychology
-* online, digital activism
-* political participation
+*media Psychology
+*online, digital activism
+*political participation
 * media & Politics
 * trust in information
 * media/information ethics
