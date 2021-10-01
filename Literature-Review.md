@@ -1,5 +1,3 @@
-# Literature Review
-
 ## Digital Activism
 
 ### From cyber-autonomism to cyber-populism: An ideological history of digital activism
