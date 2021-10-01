@@ -1,4 +1,4 @@
-<h1>Subtopics</h1>
+# Subtopics
 
 * media psychology
 * digital activism
@@ -11,6 +11,6 @@
 * technology + feminism
 * technology + social change
 
-<h1>Initial Research Takeaways</h1>
+# Initial Research Takeaways
 ### Topics/terms to explore
 * digital feminism
