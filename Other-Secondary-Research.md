@@ -12,3 +12,5 @@
 * technology + social change
 
 <h1>Initial Research Takeaways</h1>
+### Topics/terms to explore
+* digital feminism
