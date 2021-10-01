@@ -14,3 +14,4 @@
 # Initial Research Takeaways
 ### Topics/terms to explore
 * digital feminism
+* slacktivism
