@@ -34,4 +34,11 @@
 ***
 2021 (posted to YouTube): Galina Espinoza, Rebeca Ramos Duarte, Nelly Munyasia, Marevic Paron, Mariela Belski
 <br>**Comments:** panel of women, https://www.youtube.com/watch?v=TaKfAHO_liA&ab_channel=RewireNewsGroup
-* 
+* Elements that led to law getting passed in Argentina
+   * getting the conversation in public spaces
+   * young people being involved
+   * influencers (actors...)
+   * national campaign including lobbying, speaking, pressing the president (
+   * "You cannot have these laws pass without the compromise/cooperation of the president, the secretary of state..."
+   * power/pressure of the women's movement + political movement
+* What can we do in the US? 27:21
