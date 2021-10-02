@@ -3,7 +3,33 @@
 ### From cyber-autonomism to cyber-populism: An ideological history of digital activism
 ***
 2017: Paolo Gerbaudo
-<br>**Comments:** Describes TED talks as a valuable resource in the classroom, especially when teaching English
+<br>**Comments:**
 * historical transformation of digital activism
 * Digital spaces moved from a hegemonic, countercultural environment focused on non-political activities towards a counterhegemonic ambition focused on popular mobilization against neoliberal elites responsible for social disarray.
 * explains the differences in digital activism practices, and their contrasting views of the Internet as a tool and site of struggle.
+
+### Digital Activism: Using Technology to Empower Change | Darrick Morrison | TEDxTRU
+***
+2019 (posted to YouTube): Darrick Morrison
+<br>**Comments:** hippie guy talking about democratization of social change and empowerment of people
+* The Internet has lead to the democratization of social change
+* we need to turn back to ethics, create accountability structures, and create communities of empowered people
+* TRANSFORMATIONAL FESTIVALS
+* nurturing respect for reality and the environment... counteracting learned apathy
+
+### From social media to social impact | Amonge Sinxoto | TEDxLytteltonWomen
+***
+2019 (posted to YouTube): Amonge Sinxoto
+<br>**Comments:** 
+* younger generations retain information through social media
+* 4 landmarks for converting social media to social impact
+   * Invest in a cause
+   * Find them (find likeminded people)
+   * Prepare and populate a remedy
+   * Be consistent
+
+### The Global Activists Shaping the Future of Abortion Access
+***
+2021 (posted to YouTube): Galina Espinoza, Rebeca Ramos Duarte, Nelly Munyasia, Marevic Paron, Mariela Belski
+<br>**Comments:** panel of women, https://www.youtube.com/watch?v=TaKfAHO_liA&ab_channel=RewireNewsGroup
+* 
