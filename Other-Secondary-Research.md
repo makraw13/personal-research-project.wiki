@@ -15,3 +15,6 @@
 ### Topics/terms to explore
 * digital feminism
 * slacktivism
+
+### Organizations, Campaigns, Companies
+* Groundswell Fund
