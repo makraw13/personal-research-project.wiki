@@ -24,4 +24,7 @@
 * Women's Global Network for Reproductive Rights
 * GIRE: Group for Information on Reproductive Choice
 * Reproductive Health Network Kenya
-* Amnesty International Argentina 
+* Amnesty International Argentina
+* International Safe Abortion Day
+* Reproductive Health Network
+* Gloria Steinem
