@@ -46,3 +46,8 @@
    * work in solidarity
 * community conversations, have young people champion awareness
 * keep the subject of conversation in the spotlight
+* What would you like people in US to keep in mind?
+   * grassroots organization know what they're doing
+   * amplify the voices of women so they can tell their story
+   * mainstream donors should trust local grassroots organizations
+   * invest in young people (MORE YOUNG PEOPLE)
