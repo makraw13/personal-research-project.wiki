@@ -41,4 +41,8 @@
    * national campaign including lobbying, speaking, pressing the president (
    * "You cannot have these laws pass without the compromise/cooperation of the president, the secretary of state..."
    * power/pressure of the women's movement + political movement
-* What can we do in the US? 27:21
+* What can we do in the US to support global efforts? 27:21
+   * support reproductive justice networks
+   * work in solidarity
+* community conversations, have young people champion awareness
+* keep the subject of conversation in the spotlight
