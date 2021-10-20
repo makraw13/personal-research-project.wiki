@@ -58,3 +58,13 @@
 <br>**Comments:** legislation against abortion providers, Texas HB2 bill
 * Need to increase empathy for women/stop shaming women for receiving abortion
 * Need to protect abortion providers from the excessive regulations/codes that restrict their ability to provide services
+
+### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
+**
+2021: Anna Maltbie (Young Scholars in in Writing)
+<br>**Comments:**
+* Pro-choice rooted in logo, Pro-life rooted in pathos
+* Pro-choice should utilize emotional narratives to take back some of the emotion/empathy that has been driving Pro-Choice movements
+* "It is important to consider how Americans discuss and form their beliefs about abortion..."
+* Digital media separated people from the physicality, realness, of issues pertaining to the body
+* digital abortion advocacy storytelling
