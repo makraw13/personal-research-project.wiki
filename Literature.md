@@ -51,3 +51,10 @@
    * amplify the voices of women so they can tell their story
    * mainstream donors should trust local grassroots organizations
    * invest in young people (MORE YOUNG PEOPLE)
+
+### Trapped (Documentary on Amazon Prime)
+***
+2016: 
+<br>**Comments:** legislation against abortion providers, Texas HB2 bill
+* Need to increase empathy for women/stop shaming women for receiving abortion
+* Need to protect abortion providers from the excessive regulations/codes that restrict their ability to provide services
