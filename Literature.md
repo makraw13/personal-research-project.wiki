@@ -63,8 +63,8 @@
 **
 2021: Anna Maltbie (Young Scholars in in Writing)
 <br>**Comments:**
-* Pro-choice rooted in logo, Pro-life rooted in pathos
-* Pro-choice should utilize emotional narratives to take back some of the emotion/empathy that has been driving Pro-Choice movements
+* Pro-choice rooted in logos, Pro-life rooted in pathos
+* Pro-choice should utilize emotional narratives to take back some of the emotion/empathy that has been driving Pro-Life movements
 * "It is important to consider how Americans discuss and form their beliefs about abortion..."
 * Digital media separated people from the physicality, realness, of issues pertaining to the body
 * digital abortion advocacy storytelling
