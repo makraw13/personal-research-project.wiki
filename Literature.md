@@ -68,3 +68,4 @@
 * "It is important to consider how Americans discuss and form their beliefs about abortion..."
 * Digital media separated people from the physicality, realness, of issues pertaining to the body
 * digital abortion advocacy storytelling
+* subvert tactics used in pro-life campaigns (emotional narratives, talking about the baby who would have been born in terms of loss
