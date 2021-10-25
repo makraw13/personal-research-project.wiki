@@ -59,6 +59,9 @@
 * Need to increase empathy for women/stop shaming women for receiving abortion
 * Need to protect abortion providers from the excessive regulations/codes that restrict their ability to provide services
 
+
+## Abortion Advocacy Storytelling
+
 ### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
 **
 2021: Anna Maltbie (Young Scholars in in Writing)
@@ -69,3 +72,12 @@
 * Digital media separated people from the physicality, realness, of issues pertaining to the body
 * digital abortion advocacy storytelling
 * subvert tactics used in pro-life campaigns (emotional narratives, talking about the baby who would have been born in terms of loss
+
+### "My Abortion" New York Magazine
+**
+2013L Meaghan Winter
+<br>**Comments:** Paragraph testimonials from women who had or considered having abortions
+* major themes of misinformation
+* "People might be more understanding if I’d had an abortion when I was living in a car in an abusive relationship. This time, I was on birth control, with a full-time job, a boyfriend."
+* "Truly pro-life people should go light on the judgment, because shame motivates abortions."
+* major theme: "There’s no room to talk about being unsure."
