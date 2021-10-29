@@ -56,4 +56,5 @@ https://www.advocatesforyouth.org/abortion-out-loud/
 https://www.advocatesforyouth.org/abortion-out-loud/
 <br>**Comments:** 
 * "The power of storytelling can be harnessed in our collective work to **destigmatize abortion**."
+* "Reclaim works to educate policymakers and communities about the realities of abortion access and care in SE Michigan and nationwide, and about who it is that seeks out this care."
 
