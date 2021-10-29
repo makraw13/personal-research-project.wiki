@@ -39,6 +39,7 @@
 
 ### 1 in 3: Our Abortions. Our Stories. Our Lives.
 2012: Advocates for Youth
+http://www.1in3campaign.org/page/2
 <br>**Comments:** evolved into Abortion Out Loud
 * women submitted abortion stories that were displayed on a webpage like pages in a notebook
 
@@ -49,4 +50,10 @@ https://www.advocatesforyouth.org/abortion-out-loud/
 * "harnesses the power of storytelling, grassroots organizing, leadership development, and policy advocacy to **end abortion stigma and strengthen support for young people's access to abortion**."
 * collection of women's abortion stories, often accompanied by photographs and names
 * provides lots of resources and further activist steps (reach out to congress about these bills, bring these performances and art shows to your community, ...)
+
+### Reclaim
+????: Advocates for Youth
+https://www.advocatesforyouth.org/abortion-out-loud/
+<br>**Comments:** 
+* "The power of storytelling can be harnessed in our collective work to **destigmatize abortion**."
 
