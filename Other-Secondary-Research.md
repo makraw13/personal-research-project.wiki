@@ -51,8 +51,8 @@ https://www.advocatesforyouth.org/abortion-out-loud/
 * collection of women's abortion stories, often accompanied by photographs and names
 * provides lots of resources and further activist steps (reach out to congress about these bills, bring these performances and art shows to your community, ...)
 
-### Reclaim
-????: Advocates for Youth
+### Reclaim Project
+????: ...
 https://www.advocatesforyouth.org/abortion-out-loud/
 <br>**Comments:** 
 * "The power of storytelling can be harnessed in our collective work to **destigmatize abortion**."
