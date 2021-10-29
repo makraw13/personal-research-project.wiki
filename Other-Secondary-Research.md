@@ -36,4 +36,17 @@
    * #ShoutYourAbortion
 
 # Campaigns
+
 ### 1 in 3: Our Abortions. Our Stories. Our Lives.
+????: Advocates for Youth
+<br>**Comments:** evolved into Abortion Out Loud
+* women submitted abortion stories that were displayed on a webpage like pages in a notebook
+
+### Abortion Out Loud
+????: Advocates for Youth
+https://www.advocatesforyouth.org/abortion-out-loud/
+<br>**Comments:** 
+* "harnesses the power of storytelling, grassroots organizing, leadership development, and policy advocacy to **end abortion stigma and strengthen support for young people's access to abortion**."
+* collection of women's abortion stories, often accompanied by photographs and names
+* 
+
