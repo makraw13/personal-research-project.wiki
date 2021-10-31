@@ -15,6 +15,9 @@
 ### Topics/terms to explore
 * digital feminism
 * slacktivism
+* Abortion Funds
+* communities being policed for self-managed abortions
+* multiple abortion stigma
 
 ### Organizations, Campaigns, Companies
 * Groundswell Fund
@@ -58,3 +61,9 @@ https://www.advocatesforyouth.org/abortion-out-loud/
 * "The power of storytelling can be harnessed in our collective work to **destigmatize abortion**."
 * "Reclaim works to educate policymakers and communities about the realities of abortion access and care in SE Michigan and nationwide, and about who it is that seeks out this care."
 
+### We Testify
+????: ...
+https://www.wetestify.org/mobile
+<br>**Comments:** abortion storytelling dedicated to increasing diversity in the conversation
+* "We Testify invests in abortion storytellers to elevate their voices and expertise, particularly those of color, those from rural and conservative communities, those who are queer-identified, those with varying abilities and citizenship statuses, and those who needed support when navigating barriers while accessing abortion care."
+* Partnered with other organizations to create short films, supportive gifs/stickers, and comics
