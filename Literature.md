@@ -82,9 +82,9 @@
 * "Truly pro-life people should go light on the judgment, because shame motivates abortions."
 * major theme: "There’s no room to talk about being unsure."
 
-### Responsive Philanthropy
+### "Sharing Abortion Stories Means Investing in Storytellers as Leaders" Responsive Philanthropy (NCRP)
 **
 2021:Renee Bracey Sherman
-<br>**Comments:** Founder of We Testify organization
+<br>**Comments:** Founder of We Testify program
 * philanthropy needs to support and invest in storytellers as social justice leaders
 * "We needed to see abortion storytellers as the leaders they are and invest in their future, health and well-being so that their storytelling experiences were good ones, not solely memories of harassment and threats."
