@@ -18,6 +18,7 @@
 * Abortion Funds
 * communities being policed for self-managed abortions
 * multiple abortion stigma (Dr. Meera Shah pg. 12)
+* reciprocal disclosure
 
 ### Organizations, Campaigns, Companies
 * Groundswell Fund
@@ -62,8 +63,9 @@ https://www.advocatesforyouth.org/abortion-out-loud/
 * "Reclaim works to educate policymakers and communities about the realities of abortion access and care in SE Michigan and nationwide, and about who it is that seeks out this care."
 
 ### We Testify
-????: ...
+????: We Testify
 https://www.wetestify.org/mobile
 <br>**Comments:** abortion storytelling dedicated to increasing diversity in the conversation
 * "We Testify invests in abortion storytellers to elevate their voices and expertise, particularly those of color, those from rural and conservative communities, those who are queer-identified, those with varying abilities and citizenship statuses, and those who needed support when navigating barriers while accessing abortion care."
 * Partnered with other organizations to create short films, supportive gifs/stickers, and comics
+* We Testify abortion storytellers attend a retreat where they receive training on how to tell their story in a way that empowers them. "They also receive training to protect themselves from targeted harassment, not perpetuate abortion stigma and communicate effectively with reporters and media."
