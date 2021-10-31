@@ -75,9 +75,16 @@
 
 ### "My Abortion" New York Magazine
 **
-2013L Meaghan Winter
+2013: Meaghan Winter
 <br>**Comments:** Paragraph testimonials from women who had or considered having abortions
 * major themes of misinformation
 * "People might be more understanding if I’d had an abortion when I was living in a car in an abusive relationship. This time, I was on birth control, with a full-time job, a boyfriend."
 * "Truly pro-life people should go light on the judgment, because shame motivates abortions."
 * major theme: "There’s no room to talk about being unsure."
+
+### Responsive Philanthropy
+**
+2021:Renee Bracey Sherman
+<br>**Comments:** Founder of We Testify organization
+* philanthropy needs to support and invest in storytellers as social justice leaders
+* "We needed to see abortion storytellers as the leaders they are and invest in their future, health and well-being so that their storytelling experiences were good ones, not solely memories of harassment and threats."
