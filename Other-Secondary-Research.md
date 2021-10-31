@@ -12,6 +12,7 @@
 * technology + social change
 
 # Initial Research Takeaways
+
 ### Topics/terms to explore
 * digital feminism
 * slacktivism
@@ -38,6 +39,7 @@
 * hashtag activism
    * #YouKnowMe
    * #ShoutYourAbortion
+* National Network of Abortion Funds
 
 # Campaigns
 
