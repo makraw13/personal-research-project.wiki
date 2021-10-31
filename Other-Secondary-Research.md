@@ -17,7 +17,7 @@
 * slacktivism
 * Abortion Funds
 * communities being policed for self-managed abortions
-* multiple abortion stigma
+* multiple abortion stigma (Dr. Meera Shah pg. 12)
 
 ### Organizations, Campaigns, Companies
 * Groundswell Fund
