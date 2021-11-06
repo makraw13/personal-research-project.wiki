@@ -30,6 +30,14 @@
 
 ## Reproductive Rights/Justice
 
+### My Body My Choice: The Fight for Abortion Rights
+***
+2019: Robin Stevenson (BOOK)
+<br>**Comments:** history of abortion rights & campaigning, current progress & setbacks
+* trap laws, global gag rule
+* "... the needs are clear. People need accurate information about their bodies and their reproductive health. They need effective and affordable contraception to prevent unwanted pregnancies. And they need access to safe, legal abortion" (pg. 86)
+* "--you can't ban abortion. You can only ban safe abortion" (pg. 90, Dr. Adrian Eoin Edgar)
+
 ### The Global Activists Shaping the Future of Abortion Access
 ***
 2021 (posted to YouTube): Galina Espinoza, Rebeca Ramos Duarte, Nelly Munyasia, Marevic Paron, Mariela Belski
