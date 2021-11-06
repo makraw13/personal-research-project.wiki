@@ -37,6 +37,7 @@
 * trap laws, global gag rule
 * "... the needs are clear. People need accurate information about their bodies and their reproductive health. They need effective and affordable contraception to prevent unwanted pregnancies. And they need access to safe, legal abortion" (pg. 86)
 * "--you can't ban abortion. You can only ban safe abortion" (pg. 90, Dr. Adrian Eoin Edgar)
+* "'We can never convince anti-choice people of the importance of full bodily autonomy without truly understanding why they are so against it in the first place'" (page 100).
 
 ### The Global Activists Shaping the Future of Abortion Access
 ***
