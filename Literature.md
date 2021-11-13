@@ -26,7 +26,10 @@
 ### [Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
 **
 ????: Maya Dusenbery
-<br>**Comments:** Representation of abortion in films/shows### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
+<br>**Comments:** Representation of abortion in films/shows
+
+
+### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
 **
 2021: Anna Maltbie (Young Scholars in in Writing)
 <br>**Comments:**
