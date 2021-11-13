@@ -1,5 +1,13 @@
 ## Abortion Advocacy Storytelling
 
+### [Perceived social support, self-efficacy, and adjustment to abortion](https://pubmed.ncbi.nlm.nih.gov/2231279/)
+**
+1990: ...
+<br>**Comments:**
+* Women who perceived high support from their loved ones had high self-efficacy for coping with their abortion
+* Women who received less than total support had more negative psychological effects than women who didn't tell anyone
+
+
 ### [Can Storytelling Help Destroy Abortion Stigma?](https://psmag.com/social-justice/abortion-storytelling-may-reduce-stigma)
 **
 2015: Maya Dusenbery
