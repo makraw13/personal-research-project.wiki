@@ -121,7 +121,7 @@
 <br>**Comments:** 
 *
 
-###[Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
+### [Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
 **
 ????: Maya Dusenbery
 <br>**Comments:** Representation of abortion in films/shows
