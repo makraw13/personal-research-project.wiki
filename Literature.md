@@ -23,10 +23,19 @@
 <br>**Comments:** 
 
 
+### [Growing Support for Gay Marriage: Changed Minds and Changing Demographics](https://www.pewresearch.org/politics/2013/03/20/growing-support-for-gay-marriage-changed-minds-and-changing-demographics/)
+**
+2013: Pew Research Center
+<br>**Comments:** support for contact theory
+* 2003 to 2013 trends in support for gay marriage
+* Primary factors in people changing their minds/beliefs (#1 = knowing someone who is homosexual)
+
+
 ### [Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
 **
 ????: Maya Dusenbery
 <br>**Comments:** Representation of abortion in films/shows
+* Abortion portrayal census/database
 
 
 ### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
