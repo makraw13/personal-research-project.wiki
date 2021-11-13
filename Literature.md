@@ -1,7 +1,7 @@
 ## Abortion Advocacy Storytelling
 
 ### [Perceived social support, self-efficacy, and adjustment to abortion](https://pubmed.ncbi.nlm.nih.gov/2231279/)
-**
+***
 1990: B Major, et al.
 <br>**Comments:**
 * Women who perceived high support from their loved ones had high self-efficacy for coping with their abortion
@@ -9,7 +9,7 @@
 
 
 ### [Can Storytelling Help Destroy Abortion Stigma?](https://psmag.com/social-justice/abortion-storytelling-may-reduce-stigma)
-**
+***
 2015: Maya Dusenbery
 <br>**Comments:** provided lots of other links + studies
 * labeled 2014 as "the year of the abortion story"
@@ -26,13 +26,13 @@
 
 
 ### [A meta-analytic test of intergroup contact theory](https://pubmed.ncbi.nlm.nih.gov/16737372/)
-**
+***
 2006: Thomas F Pettigrew, Linda R Tropp
 <br>**Comments:** 
 
 
 ### [Growing Support for Gay Marriage: Changed Minds and Changing Demographics](https://www.pewresearch.org/politics/2013/03/20/growing-support-for-gay-marriage-changed-minds-and-changing-demographics/)
-**
+***
 2013: Pew Research Center
 <br>**Comments:** support for contact theory
 * 2003 to 2013 trends in support for gay marriage
@@ -40,14 +40,14 @@
 
 
 ### [Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
-**
+***
 ????: Maya Dusenbery
 <br>**Comments:** Representation of abortion in films/shows
 * Abortion portrayal census/database
 
 
 ### "Stories for Reproductive Freedom": A Rhetorical Analysis of Storytelling on NARAL Pro-Choice America's Website
-**
+***
 2021: Anna Maltbie (Young Scholars in in Writing)
 <br>**Comments:**
 * Pro-choice rooted in logos, Pro-life rooted in pathos
@@ -58,7 +58,7 @@
 * subvert tactics used in pro-life campaigns (emotional narratives, talking about the baby who would have been born in terms of loss
 
 ### ["My Abortion" New York Magazine](https://nymag.com/news/features/abortion-stories-2013-11/)
-**
+***
 2013: Meaghan Winter
 <br>**Comments:** Paragraph testimonials from women who had or considered having abortions
 * major themes of misinformation
@@ -68,7 +68,7 @@
 
 
 ### "Sharing Abortion Stories Means Investing in Storytellers as Leaders" Responsive Philanthropy (NCRP)
-**
+***
 2021:Renee Bracey Sherman
 <br>**Comments:** Founder of We Testify program
 * philanthropy needs to support and invest in storytellers as social justice leaders
