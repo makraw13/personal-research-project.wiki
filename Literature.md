@@ -97,3 +97,19 @@
 <br>**Comments:** Founder of We Testify program
 * philanthropy needs to support and invest in storytellers as social justice leaders
 * "We needed to see abortion storytellers as the leaders they are and invest in their future, health and well-being so that their storytelling experiences were good ones, not solely memories of harassment and threats."
+
+### "Can Storytelling Help Destroy Abortion Stigma?"
+**
+2015: Maya Dusenbery
+<br>**Comments:** 
+* labeled 2014 as "the year of the abortion story"
+* abortion stigma is under-theorized and under-studied, and it will probably take a long-term, multi-pronged effort to change. "even then, ending stigma probably won’t fix everything that keeps abortion 'inaccessible to many women, and constantly under threat.'"
+* abortion stigma is "stubbornly self-perpetuating"
+* effects of sharing abortions with unsupportive loved ones: https://pubmed.ncbi.nlm.nih.gov/2231279/
+* Selective disclosure
+* contact theory: direct personal contact with a stigmatized minority can reduce prejudice over time
+* limitations of abortion storytelling (personal storytelling is the most effective)
+* "The disclosure of a stigmatizing experience is especially likely to reduce prejudice when it takes place face-to-face and within a pre-existing and close relationship between individuals of equal status. It also helps if the storyteller and listener come from the same culture and share a similar background. Part of what helps change attitudes, Herold explains, is realizing “that this person that’s exactly like them has had this experience.”"
+* "But Kumar worries that the focus on storytelling puts too much of the implicit burden on individuals. “There’s this tendency to say, ‘Tell your story and reduce abortion stigma,’ as if you’re not supportive of reproductive rights if you don’t tell your story,”"
+* how to shift pressure off storytellers
+* marginalized groups face socioeconomic and political barriers to abortion access beyond stigma
