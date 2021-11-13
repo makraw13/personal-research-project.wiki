@@ -83,7 +83,7 @@
 * digital abortion advocacy storytelling
 * subvert tactics used in pro-life campaigns (emotional narratives, talking about the baby who would have been born in terms of loss
 
-### "My Abortion" New York Magazine
+### ["My Abortion" New York Magazine](https://nymag.com/news/features/abortion-stories-2013-11/)
 **
 2013: Meaghan Winter
 <br>**Comments:** Paragraph testimonials from women who had or considered having abortions
@@ -99,7 +99,7 @@
 * philanthropy needs to support and invest in storytellers as social justice leaders
 * "We needed to see abortion storytellers as the leaders they are and invest in their future, health and well-being so that their storytelling experiences were good ones, not solely memories of harassment and threats."
 
-### "Can Storytelling Help Destroy Abortion Stigma?"
+### [Can Storytelling Help Destroy Abortion Stigma?](https://psmag.com/social-justice/abortion-storytelling-may-reduce-stigma)
 **
 2015: Maya Dusenbery
 <br>**Comments:** provided lots of other links + studies
@@ -119,4 +119,10 @@
 **
 2006: Thomas F Pettigrew, Linda R Tropp
 <br>**Comments:** 
-* labeled
+*
+
+###[Stories Begetting Stories: How Pop Culture Reinforces Abortion Stigma--And Can Help End It](http://feministing.com/2014/06/17/stories-begetting-stories-how-pop-culture-reinforces-abortion-stigma-and-can-help-end-it/)
+**
+????: Maya Dusenbery
+<br>**Comments:** Representation of abortion in films/shows
+* 
