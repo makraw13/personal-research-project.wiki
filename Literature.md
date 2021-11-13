@@ -107,7 +107,7 @@
    * Prepare and populate a remedy
    * Be consistent
 
-## Reproductive Rights/Justice
+## Abortion, Reproductive Rights/Justice
 
 ### My Body My Choice: The Fight for Abortion Rights
 ***
@@ -148,3 +148,10 @@
 <br>**Comments:** legislation against abortion providers, Texas HB2 bill
 * Need to increase empathy for women/stop shaming women for receiving abortion
 * Need to protect abortion providers from the excessive regulations/codes that restrict their ability to provide services
+
+
+### [Beliefs about abortion risks in women returning to the clinic after their abortions: a pilot study](https://pubmed.ncbi.nlm.nih.gov/24792143/)
+***
+2014: Lisa L Littman, et al.
+<br>**Comments:**
+* "This pilot study sought to assess misinformation among abortion clients as well as the origin(s) of their abortion knowledge."
